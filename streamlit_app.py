@@ -4,7 +4,6 @@ import os
 st.title("Fusion Tools Visualization")
 st.write("This app displays the visualization created with Fusion Tools.")
 
-# Get the port from the environment variable set by Streamlit Cloud
 port = os.environ.get("PORT")
 if port:
     visualization_url = f"http://localhost:{port}"
